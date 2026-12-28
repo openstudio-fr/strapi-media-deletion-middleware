@@ -25,11 +25,11 @@
     "semantic-release": "semantic-release"
   },
   "devDependencies": {
-    "@commitlint/config-conventional": "^21.2.3",
-    "@strapi/types": "^5.57.0",
-    "prettier": "^3.9.10",
+    "@commitlint/config-conventional": "^21.3.0",
+    "@strapi/types": "^5.68.0",
+    "prettier": "^3.10.3",
     "semantic-release": "^25.0.9",
-    "typescript": "^7.0.2"
+    "typescript": "^7.1.2"
   },
   "overrides": {
     "npm": "^11.21.1"
